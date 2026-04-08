@@ -46,7 +46,7 @@ A lightweight JSP-based login application showcasing a modern, professional, and
 ## Project Structure
 
 ```text
-LoginApp/
+jspAuthentication/
 +-- login.jsp              # Login form (Tailwind UI)
 +-- loginProcess.jsp       # Credential check + success/error result
 +-- README.md              # Project documentation
@@ -57,7 +57,7 @@ Deployed inside Tomcat:
 ```text
 apache-tomcat-11.0.21/
 +-- webapps/
-|   +-- LoginApp/
+|   +-- jspAuthentication/
 |       +-- login.jsp
 |       +-- loginProcess.jsp
 |       +-- README.md
@@ -83,11 +83,11 @@ apache-tomcat-11.0.21/
    C:\apache-tomcat-11.0.21\
    ```
 
-2. **Deploy LoginApp**
-   Copy the `LoginApp` folder into the Tomcat `webapps` directory:
+2. **Deploy jspAuthentication**
+   Copy the `jspAuthentication` folder into the Tomcat `webapps` directory:
 
    ```text
-   C:\apache-tomcat-11.0.21\webapps\LoginApp\
+   C:\apache-tomcat-11.0.21\webapps\jspAuthentication\
    ```
 
 3. **Start Tomcat**
@@ -109,7 +109,7 @@ apache-tomcat-11.0.21/
 4. **Open the app**
 
    ```text
-   http://localhost:8080/LoginApp/login.jsp
+   http://localhost:8080/jspAuthentication/login.jsp
    ```
 
 ### Stopping Tomcat
@@ -130,7 +130,7 @@ Unix/macOS:
 
 ## Usage Flow
 
-1. **Open Login Page** — Navigate to `http://localhost:8080/LoginApp/login.jsp`.
+1. **Open Login Page** — Navigate to `http://localhost:8080/jspAuthentication/login.jsp`.
 2. **Enter Credentials** — Type a username and password.
 3. **Toggle Visibility** — Click the eye icon to reveal or hide the password.
 4. **Submit** — Click **Sign in** to POST credentials to `loginProcess.jsp`.
@@ -227,9 +227,9 @@ Replace the hardcoded check in `loginProcess.jsp` with a JDBC or JPA query again
 
 ## Troubleshooting
 
-**404 — `/LoginApp/login.jsp` not found**
+**404 — `/jspAuthentication/login.jsp` not found**
 
-- Verify the folder is placed under `webapps/LoginApp/`
+- Verify the folder is placed under `webapps/jspAuthentication/`
 - Confirm Tomcat is running (`http://localhost:8080` should show the Tomcat welcome page)
 - Check `logs/catalina.out` or `logs/localhost.*.log` for deployment errors
 
